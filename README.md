@@ -146,6 +146,3 @@ Developing SpeakWise provided practical experience in:
 - GitHub: [@PreetDagar](https://github.com/PreetDagar)
 - Project Repository: [SpeakWise – Pronunciation Trainer](https://github.com/PreetDagar/Pronunciation_Trainer)
 
----
-
-If you find this project useful, consider giving the repository a ⭐ on GitHub!
